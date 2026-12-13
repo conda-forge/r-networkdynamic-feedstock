@@ -3,7 +3,7 @@
 
 package:
   name: r-networkdynamic
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: ad08f65accac5a84678d2d1e8bb72e30c4f57e07be0732a11f56d0300f58bc6d
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
